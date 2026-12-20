@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect width="800" height="600" fill="#0f3f93" stroke="none"/>
+<path stroke="#6fb0ff" d="M0 470C180 470 150 250 320 250H800" stroke-width="16"/>
+<g transform="translate(330 250)"><rect x="-85" y="-62" width="170" height="124" rx="12" fill="#0f3f93"/><path d="M-60-62v-22h52v22M-60 62v22h52v-22M85-34h42M85 34h42M127-50v32M127 18v32"/><path fill="#6fb0ff" stroke="none" d="M40-30h16v60H40z"/></g>
+<path d="M190 60v80M206 60v80M232 60v80M244 60v80M268 60v80M292 60v80" stroke-width="9"/>
+<path d="M520 130h84v84h-84zM520 162h84M640 130h84v84h-84zM640 162h84M580 400h84v84h-84zM580 432h84"/>
+<g fill="#fff" stroke="none"><text x="62" y="110">Barcode</text><text x="560" y="105">Boxes</text><text x="70" y="550">Line to follow</text><text x="268" y="380">Robot</text></g></svg>

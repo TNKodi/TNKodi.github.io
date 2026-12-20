@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect width="800" height="600" fill="#0f3f93" stroke="none"/>
+<g stroke="#6fb0ff" stroke-width="5"><path d="M235 105h70M545 105h110v130M235 300h70M545 300h30M235 495h70M545 495h110V365"/><path fill="#6fb0ff" d="M290 97l15 8-15 8zM647 220l8 15 8-15zM290 292l15 8-15 8zM562 292l15 8-15 8zM647 380l8-15 8 15z"/></g>
+<path d="M30 60h205v90H30zM30 255h205v90H30zM30 450h205v90H30z"/>
+<path fill="#1259c3" d="M305 60h240v90H305zM305 255h240v90H305zM305 450h240v90H305z"/>
+<path fill="#0a2a66" d="M577 240h196v120H577z"/>
+<g fill="#fff" stroke="none" text-anchor="middle"><text x="132" y="115">PDF report</text><text x="132" y="310">Solcast data</text><text x="132" y="505">Alarms</text><text x="425" y="115">Plant details</text><text x="425" y="310">Forecasts (2)</text><text x="425" y="505">Energy losses</text><text x="675" y="295">ThingsBoard</text><text x="675" y="333">dashboards</text></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect width="800" height="600" fill="#0f3f93" stroke="none"/>
+<path stroke="#6fb0ff" d="M0 530h800" stroke-width="4"/>
+<path d="M70 530V110h660v420M70 150h660"/>
+<path d="M290 95h110v80H290zM345 175v140M318 350l12-35h30l12 35z"/>
+<path fill="#6fb0ff" stroke="none" d="M305 356h84v24h-60v52h-24z"/>
+<path d="M105 420v106h200V420"/>
+<path stroke="#6fb0ff" d="M130 505v-50h16v34h44v16zM215 510v-16h44v-40h16v56zM175 470h50v14h-50z"/>
+<path d="M470 450v76h105v-76M605 450v76h105v-76"/>
+<path stroke="#6fb0ff" d="M495 512v-46h15v31h40v15zM630 512v-15h38v-31h15v46z"/>
+<path d="M120 160h60v46h-60zM138 206h24v16h-24z"/><path stroke="#6fb0ff" d="M140 224L108 410M160 224l105 186" stroke-width="3" stroke-dasharray="10 12"/>
+<g fill="#fff" stroke="none"><text x="200" y="215">Camera</text><text x="415" y="320">Suction cup</text><text x="500" y="430">Sorted parts</text><text x="112" y="572">L-bend parts</text><text x="440" y="75">X–Y gantry</text></g></svg>

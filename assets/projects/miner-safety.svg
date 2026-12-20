@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect width="800" height="600" fill="#0f3f93" stroke="none"/>
+<path fill="#0a2a66" stroke="none" d="M0 190h800v410H0z"/><path d="M0 190h800"/>
+<path fill="#0f3f93" d="M60 560V360q0-50 50-50h580q50 0 50 50v200z"/>
+<path d="M70 60h170v100H70zM130 185h50M155 160v25"/><path stroke="#6fb0ff" d="M90 135l30-28 26 16 34-40 40 26"/>
+<circle cx="430" cy="430" r="46"/><path stroke="#6fb0ff" d="M386 416h88" stroke-width="14"/><path d="M352 560q0-72 78-72t78 72"/>
+<path d="M112 372h56v56h-56z"/><circle cx="140" cy="400" r="12"/>
+<path stroke="#6fb0ff" d="M188 380q18 20 0 40M208 366q30 34 0 68M336 396q-18 20 0 40M316 382q-30 34 0 68" stroke-width="4"/>
+<path stroke="#6fb0ff" d="M140 350C140 250 160 240 155 200" stroke-width="4" stroke-dasharray="10 12"/>
+<g fill="#fff" stroke="none"><text x="262" y="122">Live web page</text><text x="96" y="480">Smoke</text><text x="96" y="514">detector</text><text x="500" y="400">Headband:</text><text x="500" y="436">smoke and</text><text x="500" y="472">oxygen</text></g></svg>
